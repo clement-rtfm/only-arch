@@ -1,0 +1,49 @@
+@define-color bg #FFFFFF;
+@define-color fg #273042;
+@define-color gray1 #1889b9;
+@define-color gray2 #999999;
+@define-color gray3 #5e5e5f;
+@define-color gray4 #1782b0;
+@define-color gray5 #59595a;
+@define-color fg_bright #273042;
+
+window {
+    background-color: @bg;
+    border: 2px solid @gray3;
+}
+
+input {
+    background-color: @bg;
+    color: @fg;
+    border: 1px solid @gray2;
+}
+
+input:selected {
+    background-color: @gray1;
+    color: @fg_bright;
+}
+
+#entry {
+    color: @fg;
+    background-color: @bg;
+    padding: 5px;
+    margin: 2px;
+}
+
+#entry:selected {
+    background-color: @gray1;
+    color: @fg_bright;
+}
+
+scrollbar {
+    background-color: @bg;
+}
+
+scrollbar slider {
+    background-color: @gray2;
+    border-radius: 5px;
+}
+
+scrollbar slider:hover {
+    background-color: @gray3;
+}
